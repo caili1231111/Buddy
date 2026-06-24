@@ -1,0 +1,18 @@
+{
+  "C_Cpp.default.compileCommands": "${workspaceFolder}/build-femu/compile_commands.json",
+  "C_Cpp.default.configurationProvider": "",
+  "C_Cpp.intelliSenseEngine": "disabled",
+  "C_Cpp.autocomplete": "disabled",
+  "editor.suggestOnTriggerCharacters": true,
+  "editor.quickSuggestions": {
+    "other": "on",
+    "comments": "off",
+    "strings": "off"
+  },
+  "clangd.path": "/usr/bin/clangd",
+  "clangd.arguments": [
+    "--compile-commands-dir=${workspaceFolder}/build-femu",
+    "--background-index",
+    "--header-insertion=never"
+  ]
+}
